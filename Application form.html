@@ -1,0 +1,105 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Application Form</title>
+</head>
+<body>
+        <center>
+             <img src="https://www.ppgarts.edu.in/uploads/recruiters/07-01-2025_08-23-08_Face_prep_logo.png"
+        alt="College Logo" width="200" height="50">
+
+             <h1>ABC College</h1>
+             <h2>Application Form</h2>
+             <p>Please fill in the information below</p>
+
+         </center>
+         <hr>
+         <form>   
+               <h3>Student Personal Details</h3>
+               <label>Full Name:</label>
+               <input type="text" name="fullname" placeholder="Enter your name" required>
+               <br><br>
+1
+               <label>Date of Birth:</label>
+               <input type="date" name="dob" required>
+               <br><br>
+
+               <label>Gender:</label>
+               <input type="radio" name="gender" value="Male"> Male
+               <input type="radio" name="gender" value="Female"> Female
+               <input type="radio" name="gender" value="Other"> Other
+               <br><br>
+
+               <label>Email:</label>
+               <input type="email" name="email" placeholder="Enter email" required>
+               <br><br>
+               
+               <label>Phone Number:</label>
+               <input type="tel" name="phone" placeholder="Enter phone number" required>
+               <br><br>
+               
+               <label>Address:</label>
+               <textarea name="address" rows="3" cols="30" placeholder="Enter your address"></textarea>
+               <br><br>
+               
+               <hr>
+               <h3>Academic Details</h3>
+               <label>10th Percentage:</label>
+               <input type="number" name="tenth" placeholder="Enter percentage">
+               <br><br>
+
+               <label>12th Percentage:</label>
+               <input type="number" name="twelfth" placeholder="Enter percentage">
+               <br><br>
+    
+              <label>Department Applying For:</label>
+              <select name="department" required>
+              <option value="">Choose any one option</option>
+              <option value="CSAI">Computer Science with Artificial Intelligence</option>
+              <option value="DS">Data Science</option>
+              <option value="CS">Computer Science</option>
+              <option value="CA">Computer Applications</option>
+              </select>
+              <br><br>
+
+              <label>Student Photo:</label>
+              <input type="file" name="photo" accept="image/*">
+              <br><br>
+
+              <label>Upload Marksheet:</label>
+              <input type="file" name="marksheet" accept=".pdf,.jpg,.png">
+              <br><br>
+
+              <hr>
+
+              <h3>Declaration</h3>
+
+              <input type="checkbox" name="declaration" required>
+               I hereby declare that the above information is true.
+               <br><br>
+
+              <center>
+                  <input type="submit" value="Submit">
+                  <input type="reset" value="Reset">
+              </center>
+
+        </form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+    
+
+
+ 
